@@ -2,12 +2,7 @@
 
 **Master of Science in Data Science, Bryant University — Providence, RI**
 
-Data science and business analytics — building data pipelines, analytics
-platforms, and AI agents in Python, SQL, and modern data tooling.
-
-> **Work status:** Post-completion OPT (Form I-765) is pending with USCIS
-> — filed May 15, 2026. I can interview now; I can start work once my
-> Employment Authorization Document (EAD) is approved.
+Data science and business analytics — building data pipelines, analytics platforms, and AI agents in Python, SQL, and modern data tooling.
 
 ## Featured projects
 
@@ -39,5 +34,4 @@ platforms, and AI agents in Python, SQL, and modern data tooling.
 
 ---
 
-*This profile is a portfolio of projects I built. Each repo's README
-describes what it does and how to run it.*
+*This profile is a portfolio of projects I built. Each repo's README describes what it does and how to run it.*
