@@ -4,6 +4,14 @@
 
 Data science and business analytics — building data pipelines, analytics platforms, and AI agents in Python, SQL, and modern data tooling.
 
+**Open to work:** Data Analyst / Data Scientist roles — Providence, Boston, remote, or open to relocate.
+
+**Contact:** [LinkedIn](https://linkedin.com/in/aditya-ragulan) · adityaragulanconnect@gmail.com
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white) ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat&logo=snowflake&logoColor=white) ![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat&logo=dbt&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat&logo=apachekafka&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
+
+![Aditya's GitHub stats](https://github-readme-stats.vercel.app/api?username=roonion&show_icons=true&theme=default)
+
 ## Featured projects
 
 ### Data engineering & analytics
@@ -24,6 +32,7 @@ Data science and business analytics — building data pipelines, analytics platf
 
 - **Languages:** Python, SQL, TypeScript
 - **Data:** Kafka, Dagster, Airflow, dbt, Snowflake, BigQuery, PostgreSQL, MongoDB
+- **BI & reporting:** Power BI, Tableau, Excel
 - **AI / ML:** RAG, LangGraph, LangChain, vector search (Qdrant, pgvector), LLM APIs (Claude, GPT, Groq, Gemini), LiveKit voice agents, NLP
 - **Frameworks & tools:** FastAPI, React, Next.js, Docker, Git
 
