@@ -1,46 +1,38 @@
-# Aditya Ragulan
+# Hi, I'm Aditya
 
-**Master of Science in Data Science, Bryant University — Providence, RI**
+Data Science grad from Bryant University, living in Providence, RI. I build data pipelines, analytics platforms, and AI agents — mostly in Python and SQL.
 
-Data science and business analytics — building data pipelines, analytics platforms, and AI agents in Python, SQL, and modern data tooling.
+I'm looking for Data Analyst or Data Scientist roles. Happy to work in Providence or Boston, remote is fine too, and I'm open to relocating for the right role.
 
-**Open to work:** Data Analyst / Data Scientist roles — Providence, Boston, remote, or open to relocate.
+Find me on [LinkedIn](https://linkedin.com/in/aditya-ragulan) or email me at adityaragulanconnect@gmail.com.
 
-**Contact:** [LinkedIn](https://linkedin.com/in/aditya-ragulan) · adityaragulanconnect@gmail.com
+## Some things I've built
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white) ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat&logo=snowflake&logoColor=white) ![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat&logo=dbt&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat&logo=apachekafka&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
+**E-Commerce Streaming Analytics Platform** — real-time analytics on e-commerce data. Kafka for streaming, Dagster for orchestration, BigQuery on the back, React + FastAPI dashboard on the front. Includes A/B testing.
 
-![Aditya's GitHub stats](https://github-readme-stats.vercel.app/api?username=roonion&show_icons=true&theme=default)
+**HealthCare Analytics Platform** — Snowflake + dbt + S3. Raw hospital data in, clean star-schema mart out.
 
-## Featured projects
+**Enterprise Analytics Platform** — end-to-end analytics for customer behaviour, transactions and support. Airflow ETL, Postgres warehouse, Metabase / Streamlit dashboards.
 
-### Data engineering & analytics
-- [E-Commerce Streaming Analytics Platform](https://github.com/roonion/-E-COMMERCE-STREAMING-ANALYTICS-PLATFORM) — Real-time e-commerce analytics: Kafka event streaming, Dagster orchestration, Lambda architecture, BigQuery, statistical A/B testing, React + FastAPI dashboard.
-- [HealthCare Analytics Platform](https://github.com/roonion/HealthCare_Analytics_Platform) — Healthcare analytics with Snowflake, dbt, and S3: ELT from raw CSVs through staging and intermediate models to a star-schema mart.
-- [Enterprise Analytics Platform](https://github.com/roonion/Enterprise_Analytics_Platform) — End-to-end analytics for customer behaviour, transactions, and support: Airflow ETL, PostgreSQL warehouse, Metabase / Streamlit dashboards.
+**Legal Document RAG Pipeline** — RAG over legal docs with multi-hop retrieval, hybrid search and reranking. FastAPI, LangGraph, Next.js, Qdrant.
 
-### AI / RAG & voice agents
-- [Legal Document RAG Pipeline](https://github.com/roonion/Legal-Document-RAG-Pipeline) — Legal document RAG with multi-hop retrieval, hybrid BM25/dense search, cross-encoder reranking, and multi-provider LLM support (FastAPI, LangGraph, Next.js, Qdrant, Postgres).
-- [Healthcare Voice AI Agent](https://github.com/roonion/Healthcare-Voice-AI-Agent) — Voice AI agent for clinical patient intake: LiveKit, Twilio, Deepgram, GPT-4.1, ElevenLabs, FHIR.
-- [Conversational AI Assistant](https://github.com/roonion/Conversational_AI_assistant) — General-purpose conversational AI assistant with personalized memory and RAG over uploaded documents (Claude Sonnet 4.5, FastAPI, React).
-- [Solon — Underwriting Platform](https://github.com/roonion/solon-underwriting-platform) — Underwriting demo: upload a pitch deck / SOC 2 PDF and run multi-source extraction, reconciliation, and rules-based scoring (Next.js 14, FastAPI, Postgres pgvector, Temporal).
+**Healthcare Voice AI Agent** — voice agent for patient intake. LiveKit, Twilio, Deepgram, GPT-4.1, ElevenLabs, FHIR.
 
-### Coursework
-- [bryant-projects](https://github.com/roonion/bryant-projects) — Bryant University coursework: Python, machine learning, NLP, SQL, graph analysis, dashboards, and statistics. Team coursework with Conor Eunson and Trevor Francis.
+**Conversational AI Assistant** — a general chatbot with memory and RAG over uploaded docs. Claude, FastAPI, React.
 
-## Skills
+**Solon — Underwriting Platform** — upload a pitch deck or SOC 2 report, get extraction, reconciliation and a rules-based score. Next.js, FastAPI, pgvector, Temporal.
 
-- **Languages:** Python, SQL, TypeScript
-- **Data:** Kafka, Dagster, Airflow, dbt, Snowflake, BigQuery, PostgreSQL, MongoDB
-- **BI & reporting:** Power BI, Tableau, Excel
-- **AI / ML:** RAG, LangGraph, LangChain, vector search (Qdrant, pgvector), LLM APIs (Claude, GPT, Groq, Gemini), LiveKit voice agents, NLP
-- **Frameworks & tools:** FastAPI, React, Next.js, Docker, Git
+**bryant-projects** — coursework from Bryant: Python, ML, NLP, SQL, dashboards. Some of it team work with Conor Eunson and Trevor Francis.
+
+## Tools I use
+
+Python, SQL, TypeScript · Kafka, Dagster, Airflow, dbt, Snowflake, BigQuery, Postgres, MongoDB · Power BI, Tableau, Excel · RAG, LangGraph, LangChain, Qdrant, pgvector · FastAPI, React, Next.js, Docker, Git
 
 ## Education
 
-- **M.S. Data Science, Bryant University** — Smithfield, RI, graduated May 2026
-- **B.S. Computer Applications** — 2023
+- M.S. Data Science, Bryant University — graduated May 2026
+- B.S. Computer Applications — 2023
 
 ---
 
-*This profile is a portfolio of projects I built. Each repo's README describes what it does and how to run it.*
+Each repo has its own README if you want the details.
