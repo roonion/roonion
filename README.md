@@ -8,11 +8,6 @@ Data science and business analytics — building data pipelines, analytics platf
 
 **Contact:** [LinkedIn](https://linkedin.com/in/aditya-ragulan) · adityaragulanconnect@gmail.com
 
-## Right now
-
-- Job hunting for Data Analyst / Data Scientist roles
-- Prepping for interviews
-- Cleaning up my GitHub repos and profile
 
 ## Featured projects
 
